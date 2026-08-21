@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+.nyc_output/
+dist/
+.wrangler/
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+data/
+*.log
+*.pid
+*.pid.lock
+*.tsbuildinfo
+.DS_Store

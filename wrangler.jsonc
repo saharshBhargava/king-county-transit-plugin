@@ -1,0 +1,34 @@
+{
+  "name": "delicate-lab-e795",
+  "main": "src/worker.js",
+  "workers_dev": true,
+  "preview_urls": false,
+  "compatibility_date": "2026-08-16",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "PUBLIC_BASE_URL": "https://delicate-lab-e795.saharsh-bhargava.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "binding": "TRANSIT_DB",
+      "database_name": "king-county-transit",
+      "database_id": "77fb5c25-d3a5-46d7-9e67-1774b3f5503e",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false,
+      "persist": true,
+      "head_sampling_rate": 1
+    }
+  }
+}
